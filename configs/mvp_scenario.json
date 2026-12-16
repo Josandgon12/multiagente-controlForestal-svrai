@@ -1,0 +1,22 @@
+{
+  "width": 20,
+  "height": 20,
+  "default_terrain": "dense_forest",
+  "default_moisture": 0.56,
+  "moore_neighborhood": true,
+  "wind_bias": [0.0, 0.0],
+  "initial_fires": [[6, 15], [15, 6], [16, 16], [10, 10]],
+  "agent_positions": [[2, 2], [2, 3], [3, 2], [3, 3]],
+  "max_resources": 35,
+  "vision_radius": null,
+  "max_steps": 100,
+  "fire_spread_interval": 3,
+  "fire_seed": 42,
+  "agent_seed": 100,
+  "non_combustible_cells": [],
+  "critical_cells": [[15, 6], [15, 7], [16, 6], [16, 7]],
+  "critical_value": 5.0,
+  "scheduled_fires": {
+    "18": [[5, 16], [16, 12]]
+  }
+}
